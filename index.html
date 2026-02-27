@@ -421,6 +421,7 @@
         <div class="menu-label" style="margin-top:8px;">Owner Menu</div>
         <a onclick="showPage('pengaturan')" id="nav-pengaturan"><span class="icon">⚙️</span> Pengaturan Toko</a>
         <a onclick="showPage('users')" id="nav-users"><span class="icon">👥</span> Kelola Admin</a>
+        <a onclick="showPage('ebook')" id="nav-ebook"><span class="icon">📚</span> Kelola e-Book</a>
         <div class="menu-label" style="margin-top:8px;">Akun Saya</div>
         <a onclick="showPage('profil')" id="nav-profil"><span class="icon">👤</span> Profil Saya</a>
         <div class="menu-label" style="margin-top:8px;">Website</div>
@@ -855,7 +856,7 @@ Minggu: 07.00 - 13.00</textarea><div style="font-size:12px;color:#888;margin-top
                 <tbody>
                     <tr>
                         <td><strong>owner</strong></td><td>Owner Bilco</td>
-                        <td style="font-size:12px;color:#666;">owner@bilco.com</td>
+                        <td style="font-size:12px;color:#666;"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="29465e474c5b694b40454a46074a4644">[email&#160;protected]</a></td>
                         <td><span class="badge" style="background:#f3e5f5;color:#7b1fa2;">👑 Superadmin</span></td>
                         <td style="color:#888;font-size:12px;">01/01/2024</td>
                         <td>
@@ -881,7 +882,7 @@ Minggu: 07.00 - 13.00</textarea><div style="font-size:12px;color:#888;margin-top
                     </tr>
                     <tr>
                         <td><strong>admin1</strong></td><td>Siti Admin</td>
-                        <td style="font-size:12px;color:#666;">siti@bilco.com</td>
+                        <td style="font-size:12px;color:#666;"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="60130914092002090c030f4e030f0d">[email&#160;protected]</a></td>
                         <td><span class="badge badge-info">🔧 Admin</span></td>
                         <td style="color:#888;font-size:12px;">15/03/2024</td>
                         <td>
@@ -929,6 +930,21 @@ Minggu: 07.00 - 13.00</textarea><div style="font-size:12px;color:#888;margin-top
     </div>
 </div>
 
+<!-- ════════════════ E-BOOK ════════════════ -->
+<div class="page-view" id="page-ebook">
+    <div class="card">
+        <div class="card-header">
+            <div class="card-title">Daftar e-Book</div>
+            <button class="btn btn-primary" disabled style="opacity:0.5; cursor:not-allowed;">+ Tambah e-Book</button>
+        </div>
+        <div style="text-align: center; padding: 80px 20px;">
+            <div style="font-size: 64px; margin-bottom: 20px;">📖</div>
+            <p style="font-size: 16px; color: #ccc;">Fitur e-Book belum tersedia.</p>
+            <p style="font-size: 13px; color: #ddd; margin-top: 8px;">Konten akan ditampilkan di sini setelah fitur aktif.</p>
+        </div>
+    </div>
+</div>
+
 <!-- ════════════════ PROFIL ════════════════ -->
 <div class="page-view" id="page-profil">
     <div class="card" style="max-width:520px;">
@@ -951,7 +967,7 @@ Minggu: 07.00 - 13.00</textarea><div style="font-size:12px;color:#888;margin-top
 </div><!-- end main-content -->
 </div><!-- end admin-layout -->
 
-<script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 
 // ── Sidebar Toggle ──
 const sidebar       = document.getElementById('sidebar');
@@ -1022,7 +1038,7 @@ if (scrollParam && parseInt(scrollParam) > 0) {
 const PAGE_TITLES = {
     dashboard: 'Dashboard', produk: 'Kelola Produk', paket: 'Kelola Paket',
     promo: 'Banner Promo', pengaturan: '⚙️ Pengaturan Toko',
-    users: '👥 Kelola Admin', profil: '👤 Profil Saya',
+    users: '👥 Kelola Admin', ebook: '📚 Kelola e-Book', profil: '👤 Profil Saya',
     produk_tambah: 'Tambah Produk', produk_edit: 'Edit Produk',
     paket_tambah: 'Tambah Paket', paket_edit: 'Edit Paket',
     user_tambah: 'Tambah Admin',
